@@ -1,0 +1,271 @@
+{
+  "version": "1.2",
+  "name": "Open Extended Jungian Type Scales",
+  "description": "32-item personality inventory for determining MBTI-style type",
+  "scale": {
+    "1": "Strongly agree with left statement",
+    "2": "Somewhat agree with left statement",
+    "3": "Neutral / No preference",
+    "4": "Somewhat agree with right statement",
+    "5": "Strongly agree with right statement"
+  },
+  "items": [
+    {
+      "id": 1,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I prefer to be around people most of the time",
+      "right": "I prefer to spend time alone most of the time"
+    },
+    {
+      "id": 2,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I focus on concrete facts and details",
+      "right": "I focus on abstract concepts and possibilities"
+    },
+    {
+      "id": 3,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I make decisions based on logic and objective analysis",
+      "right": "I make decisions based on values and how others feel"
+    },
+    {
+      "id": 4,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I prefer to have things decided and settled",
+      "right": "I prefer to keep my options open"
+    },
+    {
+      "id": 5,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I am energized by social interactions",
+      "right": "I am drained by too much social interaction"
+    },
+    {
+      "id": 6,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I trust experience and what has worked before",
+      "right": "I trust inspiration and new approaches"
+    },
+    {
+      "id": 7,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I value fairness and consistency above all",
+      "right": "I value compassion and individual circumstances"
+    },
+    {
+      "id": 8,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I like to follow schedules and plans",
+      "right": "I like to be spontaneous and flexible"
+    },
+    {
+      "id": 9,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I think out loud and talk through ideas",
+      "right": "I reflect internally before speaking"
+    },
+    {
+      "id": 10,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I am practical and focus on the present",
+      "right": "I am imaginative and focus on the future"
+    },
+    {
+      "id": 11,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I prefer to be direct, even if it might hurt feelings",
+      "right": "I prefer to be tactful and considerate of feelings"
+    },
+    {
+      "id": 12,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I feel stressed when things are unfinished",
+      "right": "I feel stressed when forced to make final decisions"
+    },
+    {
+      "id": 13,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I have a wide circle of friends and acquaintances",
+      "right": "I have a small circle of close friends"
+    },
+    {
+      "id": 14,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I prefer step-by-step instructions",
+      "right": "I prefer to figure things out on my own"
+    },
+    {
+      "id": 15,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I analyze situations objectively, setting emotions aside",
+      "right": "I consider emotions and values as important data"
+    },
+    {
+      "id": 16,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I complete tasks well before deadlines",
+      "right": "I work best under deadline pressure"
+    },
+    {
+      "id": 17,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I am easy to get to know",
+      "right": "I take time to open up to others"
+    },
+    {
+      "id": 18,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I describe things in literal, precise terms",
+      "right": "I describe things using metaphors and analogies"
+    },
+    {
+      "id": 19,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I find flaws and critique ideas easily",
+      "right": "I find merits and encourage ideas easily"
+    },
+    {
+      "id": 20,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I prefer structured environments with clear expectations",
+      "right": "I prefer flexible environments with room for adaptation"
+    },
+    {
+      "id": 21,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I am expressive and show emotions openly",
+      "right": "I am reserved and keep emotions private"
+    },
+    {
+      "id": 22,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I notice sensory details in my environment",
+      "right": "I notice patterns and underlying meanings"
+    },
+    {
+      "id": 23,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I believe truth is more important than tact",
+      "right": "I believe tact is as important as truth"
+    },
+    {
+      "id": 24,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I make lists and organize my tasks",
+      "right": "I go with the flow and adapt as needed"
+    },
+    {
+      "id": 25,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I actively seek out new social situations",
+      "right": "I am content with familiar social situations"
+    },
+    {
+      "id": 26,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I value hands-on, practical experience",
+      "right": "I value theoretical knowledge and frameworks"
+    },
+    {
+      "id": 27,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I focus on what makes sense logically",
+      "right": "I focus on what matters to people involved"
+    },
+    {
+      "id": 28,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I like to finish one project before starting another",
+      "right": "I enjoy juggling multiple projects at once"
+    },
+    {
+      "id": 29,
+      "dimension": "EI",
+      "leftTrait": "E",
+      "rightTrait": "I",
+      "left": "I enjoy being the center of attention",
+      "right": "I prefer to observe from the sidelines"
+    },
+    {
+      "id": 30,
+      "dimension": "SN",
+      "leftTrait": "S",
+      "rightTrait": "N",
+      "left": "I remember events as detailed snapshots",
+      "right": "I remember events as general impressions"
+    },
+    {
+      "id": 31,
+      "dimension": "TF",
+      "leftTrait": "T",
+      "rightTrait": "F",
+      "left": "I see myself as thick-skinned and objective",
+      "right": "I see myself as tender-hearted and empathetic"
+    },
+    {
+      "id": 32,
+      "dimension": "JP",
+      "leftTrait": "J",
+      "rightTrait": "P",
+      "left": "I prefer routines and predictability",
+      "right": "I prefer variety and new experiences"
+    }
+  ]
+}
+
